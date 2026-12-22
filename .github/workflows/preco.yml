@@ -1,7 +1,7 @@
 name: Sincronizar preço e publicar
 on:
   schedule:
-    - cron: "17 */6 * * *"   # a cada 6 horas
+    - cron: "17 * * * *"   # a cada hora
   workflow_dispatch:
   push:
     branches: [main]
